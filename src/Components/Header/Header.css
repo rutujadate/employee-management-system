@@ -1,0 +1,24 @@
+.headerSection{
+    /* background-color:black;
+    color:goldenrod;
+    font-weight: 800;
+    padding: 8px 30px;
+    
+    position: relative;
+    font-weight: 800;
+    margin-bottom: 30px; */
+     background-color: rgb(233, 229, 250);
+    text-align: center;
+    padding: 10px 0px;
+    position: sticky;
+    top: 0;
+    box-shadow: 3px 3px 3px 3px rgb(174, 172, 172);
+
+}
+.headerTitle {
+    font-size: 25px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

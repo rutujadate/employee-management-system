@@ -1,0 +1,51 @@
+.OuterBody{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+caption{
+    display:flex;
+    justify-content: center;
+    margin:20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: brown;
+     position: sticky;
+    top: 0;
+    
+    
+}
+.buttons{
+     display: flex;
+    gap:20px;
+    padding:5px 10px;
+}
+.updateButton{
+    background-color: gray;
+    color:white;
+    font-weight: bold;
+    border:none;
+    border-radius: 8px;
+    /* width:10%; */
+    padding:10px 10px ;
+}
+.deleteButton{
+    background-color:red;
+    color:white;
+    font-weight: bold;
+    border:none;
+    border-radius: 8px;
+    /* width:10%; */
+    padding:10px 10px ;
+
+}
+table{
+    border-collapse: collapse;
+
+
+}
+th,td{
+    border:1px solid black;
+    padding:10px 10px;
+}

@@ -1,0 +1,101 @@
+.outerBody{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.registerBox{
+    border:none;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px 3px rgb(174, 172, 172);
+    width:40%;
+    padding:10px 10px; 
+}
+.registerblock{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+}
+.heading{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.mainHeading{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+    color:gray;
+}
+.registerContent{
+    background-color: rgb(248, 249, 250);
+    margin-top: 20px;
+    padding:0px 10px;
+    padding-bottom: 15px;
+    border-radius: 4px;
+    border: 2px solid rgb(201, 201, 201);
+}
+.inputFeildHeading{
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.nameInputFeild{
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+.firstName,.middleName,.lastName{
+    width: 170px;
+    margin-top: 10px;
+     border-radius: 3px;
+    border: 1px solid lightskyblue;
+
+}
+.email,.pHNumber,.selectFeild,.date{
+    width: 280px;
+    margin-top: 10px;
+     border-radius: 3px;
+    border: 1px solid lightskyblue;
+}
+
+.streetAddress{
+    width:99%;
+    border-radius: 3px;
+    margin-top: 10px;
+    border: 1px solid lightblue
+    /* padding:5px; */
+}
+.cityAddress{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    gap: 10px;
+}
+.city,.country,.pincode{
+    width:100%;
+    border-radius: 3px;
+    border: 1px solid lightskyblue;
+}
+.state{
+    width:100%;
+    border-radius: 3px;
+    border: 1px solid lightblue
+}
+.registerButton{
+    width: 100%;
+    padding:7px;
+    background-color:blue;
+    color:white;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 10px;
+    border:none;
+    border-radius: 5px;
+}
+
+

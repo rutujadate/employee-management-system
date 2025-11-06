@@ -1,0 +1,81 @@
+{
+  "employeeDetails": [
+    {
+      "id": "888c",
+      "firstName": "Shravani",
+      "middleName": "Sandeep",
+      "lastName": "Gunjal",
+      "selectFeild": "Single",
+      "birthDate": "2005-11-09",
+      "email": "shranavi5646@gmail.com",
+      "phoneNumber": "78945610",
+      "streetAddress": "At post ane",
+      "city": "pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "pinCode": "412410"
+    },
+    {
+      "id": "dbcd",
+      "firstName": "Rutuja",
+      "middleName": "Balasaheb",
+      "lastName": "Date",
+      "selectFeild": "Single",
+      "birthDate": "2004-12-01",
+      "email": "daterutuja5646@gmail.com",
+      "phoneNumber": "8468835980",
+      "streetAddress": "At post ane",
+      "city": "pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "pinCode": "412410"
+    },
+    {
+      "id": "23d8",
+      "firstName": "Rutuja",
+      "middleName": "Balasaheb",
+      "lastName": "Date",
+      "selectFeild": "Single",
+      "birthDate": "2004-12-01",
+      "email": "daterutuja5646@gmail.com",
+      "phoneNumber": "8468835980",
+      "streetAddress": "At post ane",
+      "city": "pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "pinCode": "412410"
+    }
+  ],
+  "projects": [
+    {
+      "id": "0f82",
+      "heading": "first project",
+      "subHeading": "first project"
+    },
+    {
+      "id": "f3c7",
+      "heading": "first project",
+      "subHeading": "first project"
+    },
+    {
+      "id": "0cfb",
+      "heading": "Rutuja Date",
+      "subHeading": "Rutuja Date"
+    },
+    {
+      "id": "2c36",
+      "heading": "second project",
+      "subHeading": "second project"
+    },
+    {
+      "id": "0354",
+      "heading": "abcd",
+      "subHeading": "abcd"
+    },
+    {
+      "id": "67cf",
+      "heading": "xyz",
+      "subHeading": "xyz"
+    }
+  ]
+}
